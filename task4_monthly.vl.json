@@ -1,7 +1,7 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
   "description": "Task 4: monthly average PM2.5 per station (grouped bars)",
-  "data": {"url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/Week_12/RollNumber_Section/air_quality.csv"},
+  "data": {"url": "https://raw.githubusercontent.com/yusrashahzad/DAV_LAB13/refs/heads/main/air_quality.csv"},
   "transform": [{"filter": "isValid(datum.pm25)"}],
   "mark": "bar",
   "encoding": {
