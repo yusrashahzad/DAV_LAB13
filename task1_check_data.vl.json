@@ -1,0 +1,19 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Task 1: valid vs missing pm25 readings per station",
+  "data": {"url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/Week_12/RollNumber_Section/air_quality.csv"},
+  "transform": [
+    {"calculate": "isValid(datum.pm25) ? 'Valid' : 'Missing'", "as": "status"}
+  ],
+  "mark": "bar",
+  "encoding": {
+    "x": {"field": "station", "type": "nominal"},
+    "y": {"aggregate": "count", "type": "quantitative", "title": "Number of rows"},
+    "color": {"field": "status", "type": "nominal"},
+    "tooltip": [
+      {"field": "station", "type": "nominal"},
+      {"field": "status", "type": "nominal"},
+      {"aggregate": "count", "type": "quantitative", "title": "Rows"}
+    ]
+  }
+}
