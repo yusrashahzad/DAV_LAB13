@@ -3,7 +3,7 @@
   "description": "Task 3: daily PM2.5 with alert limit at 75",
   "width": 700,
   "height": 350,
-  "data": {"url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/Week_12/RollNumber_Section/air_quality.csv"},
+  "data": {"url": "https://raw.githubusercontent.com/yusrashahzad/DAV_LAB13/refs/heads/main/air_quality.csv"},
   "transform": [{"filter": "isValid(datum.pm25)"}],
   "layer": [
     {
